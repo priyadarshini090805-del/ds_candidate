@@ -15,3 +15,6 @@ To continue extracting insights responsibly, a behavioral sentiment proxy was de
 ## Repository Link
 https://github.com/priyadarshini090805-del/ds_candidate
 
+## Open in Google Colab
+https://colab.research.google.com/drive/1TQ8yX83jH5yCzrIIo7nwfxHXRtpTGyNj?usp=sharing
+
